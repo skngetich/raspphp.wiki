@@ -86,6 +86,9 @@ Go to your web browser and put the address of the raspberry pi on the address ba
 
 ![](https://github.com/kongSteve/raspphp/blob/master/web.PNG)
 
+![](https://github.com/kongSteve/raspphp/blob/master/web2.PNG)
+
+
 
 
 
