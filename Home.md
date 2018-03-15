@@ -26,5 +26,17 @@ To check if apache is installed run the command:
 
 **2. php**
 
+First, check if php is installed.This is done by the running the command below:
+
+>**`php --version``
+
+The above command shows you the version of php installed in your system.
+
+If there is no output then you need to install php.This is done by running the command below.
+
+>**`sudo apt install php`**  or
+
+>**`sudo apt install php5`** 
+
 **1. Apache**
 
