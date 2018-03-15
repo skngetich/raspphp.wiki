@@ -5,12 +5,27 @@ The first thing is to wire up the LED to the Raspberry Pi.
 * Connect the LED to **GPIO pin 18**
 *along with a 330ohm resistor to GND
 That is the LED we are controlling with php web server
+
+next, clone this repository to the **/var/www/html/**. Run the following command.
+
+>**`cd /var/www/html/`**
+
+>**`sudo git clone `**
+
+check to see if the folder has been cloned to **/var/www/html/** by running the following command:
+
+>**`ls`**
+
+you should see the folder **raspphp** .get into the folder by running the command below;
+
+>**`cd raspphp`**
+
 ***
 ## Prerequisite
 Lets first update the raspberryPi system. In the terminal run:
 > **`sudo apt update`**
 
->** `sudo apt upgrade`**
+>**`sudo apt upgrade`**
 
 In order for php to turn on/off the LED we need to have the following packages installed:
 
@@ -38,5 +53,9 @@ If there is no output then you need to install php.This is done by running the c
 
 >**`sudo apt install php5`** 
 
-**1. Apache**
+## Installing the webpage
+First, go to the **/var/www/html/** folder.This is the folder that serves the webpage on to the browser.use the following command.
+
+>**`cd /var/www/html
+
 
