@@ -74,7 +74,12 @@ run the gpio command to check the installation:
 
 Now lets run turn on the led command by running the following command:
 
->**`gpio -g `
+>**`gpio -g mode 18 out`**  this sets the pin mode to OUTPUT
+
+>**`gpio -g write 18 1`**   this turns on the LED light on
+
+>**`gpio -g write 18 0`**  this turns on the LED light off
+
 
 
 
