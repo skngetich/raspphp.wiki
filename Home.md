@@ -81,6 +81,14 @@ Now let's run the gpio command to turn on the led command by running the followi
 
 >**`gpio -g write 18 0`**  this turns on the LED light off
 
+## Run the Web Server
+Go to your web browser and put the address of the raspberry pi on the address bar
+
+![](https://github.com/kongSteve/raspphp/blob/master/web.PNG)
+
+
+
+
 
 
 
