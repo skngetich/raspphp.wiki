@@ -1,4 +1,5 @@
 # This project turns on/off led using a Raspberry Pi web server
+
 ## **Getting Started**
 The first thing is to wire up the LED to the Raspberry Pi.
 ![LED connection to the Raspberry Pi](https://github.com/kongSteve/raspphp/blob/master/Pi-LED.png)
@@ -23,7 +24,7 @@ you should see the folder **raspphp** .get into the folder by running the comman
 ***
 ## Prerequisite
 Lets first update the raspberryPi system. In the terminal run:
-> **`sudo apt update`**
+>**`sudo apt update`**
 
 >**`sudo apt upgrade`**
 
@@ -36,13 +37,13 @@ To install apache in the terminal run:
 
 To check if apache is installed run the command:
 
->`apache2 help`
+>**`apache2 help`**
 
 ### 2. php
 
 First, check if php is installed.This is done by the running the command below:
 
->**`php --version``
+>**`php --version``**
 
 The above command shows you the version of php installed in your system.
 
@@ -72,7 +73,7 @@ run the gpio command to check the installation:
 
 >**`gpio readall`**
 
-Now lets run turn on the led command by running the following command:
+Now let's run the gpio command to turn on the led command by running the following command:
 
 >**`gpio -g mode 18 out`**  this sets the pin mode to OUTPUT
 
