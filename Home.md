@@ -43,7 +43,7 @@ To check if apache is installed run the command:
 
 First, check if php is installed.This is done by the running the command below:
 
->**`php --version``**
+>**`php --version`**
 
 The above command shows you the version of php installed in your system.
 
