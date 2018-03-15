@@ -29,7 +29,7 @@ Lets first update the raspberryPi system. In the terminal run:
 
 In order for php to turn on/off the LED we need to have the following packages installed:
 
-**1. Apache**
+### 1. Apache
 To install apache in the terminal run:
 
 >**`sudo apt install apache2`**
@@ -38,8 +38,7 @@ To check if apache is installed run the command:
 
 >`apache2 help`
 
-
-**2. php**
+### 2. php
 
 First, check if php is installed.This is done by the running the command below:
 
@@ -53,9 +52,29 @@ If there is no output then you need to install php.This is done by running the c
 
 >**`sudo apt install php5`** 
 
-## Installing the webpage
-First, go to the **/var/www/html/** folder.This is the folder that serves the webpage on to the browser.use the following command.
+### 3. wiringPi
 
->**`cd /var/www/html
+This package helps to control the state of the LED.
+
+In the **raspphp** folder get into a subfolder called **wiringPi**:
+
+>**`cd wiringPi`**
+
+once in the folder run the command below:
+
+>**`./build`**
+
+This will set up the package that you are going to use to control the state of the led light.
+
+run the gpio command to check the installation:
+
+>**`gpio -v`**
+
+>**`gpio readall`**
+
+Now lets run turn on the led command by running the following command:
+
+>**`gpio -g `
+
 
 
